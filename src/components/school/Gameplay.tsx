@@ -141,6 +141,10 @@ export default function Gameplay() {
       setScore(s => s + 1)
     }
     setAnswerState('idle')
+    // Reset match type state for next task
+    setMatchedPairs([])
+    setSelectedLeft(null)
+    setShowHint(false)
     if (currentIndex < totalTasks - 1) {
       setCurrentIndex(currentIndex + 1)
     } else {
